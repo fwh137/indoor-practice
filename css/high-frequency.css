@@ -1,0 +1,45 @@
+/* High-frequency study index; follows the existing site's light/dark theme. */
+.hf-open{border-color:var(--accent);color:var(--accent);font-weight:700;background:rgba(23,107,101,.07)}
+[data-theme=dark] .hf-open{border-color:#70bfaf;color:#b3e7da}
+#hfDialog{width:min(1000px,calc(100vw - 28px));max-width:1000px;max-height:92vh;padding:0;overflow:auto}
+.hf-dialog{display:grid;gap:14px;padding:20px;min-width:0}
+.hf-dialog-head{display:flex;align-items:flex-start;gap:12px;justify-content:space-between}
+.hf-dialog-head h2{font-size:21px;margin:0 0 5px;color:inherit}
+.hf-dialog-head p,.hf-footnote{margin:0;line-height:1.6}
+.hf-dialog-head button{flex:none}
+.hf-toolbar{display:grid;grid-template-columns:minmax(160px,1.4fr) minmax(145px,.8fr) auto;gap:10px;align-items:end}
+.hf-field{display:grid;gap:5px;font-size:13px;font-weight:600;min-width:0}
+.hf-field input{border:1px solid var(--border);border-radius:9px;background:transparent;color:inherit;font:inherit;font-size:16px;min-height:42px;padding:8px 11px;min-width:0;width:100%}
+.hf-field select{width:100%;min-width:0}
+.hf-check{display:flex;align-items:center;gap:6px;min-height:42px;font-size:14px;white-space:nowrap}
+.hf-check input{width:18px;height:18px;accent-color:var(--accent)}
+.hf-summary{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;border-top:1px solid var(--border);padding-top:11px}
+#hfSummary{font-size:14px;font-weight:600}
+.hf-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;align-items:start}
+.hf-card{border:1px solid var(--border);border-radius:12px;padding:13px;display:grid;gap:10px;min-width:0;background:rgba(127,140,155,.035)}
+.hf-card-head{display:flex;gap:6px 8px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+.hf-card h3{font-size:17px;line-height:1.4;margin:0;color:inherit}
+.hf-pill{border-radius:6px;padding:3px 7px;font-size:12px;font-weight:700;white-space:nowrap;border:1px solid var(--border);color:inherit}
+.hf-pill.hf-high{background:#dff2ee;color:#125c53;border-color:#91cbbb}
+[data-theme=dark] .hf-pill.hf-high{background:#214c46;color:#abe0d0;border-color:#478677}
+.hf-note{line-height:1.55;font-size:13px;margin:0;min-height:0;color:inherit;opacity:.85}
+.hf-card-meta{display:flex;justify-content:space-between;gap:8px;align-items:center;flex-wrap:wrap}
+.hf-card-meta small{font-size:12px}
+.hf-card-meta button{min-height:36px;padding:6px 10px;font-size:13px}
+.hf-item-list{display:grid;gap:5px}
+.hf-item{width:100%;text-align:left;display:flex;align-items:center;gap:8px;min-width:0;min-height:42px;padding:8px 9px;border:1px solid var(--border);border-radius:8px;text-decoration:none;font-size:14px;background:transparent;color:inherit}
+.hf-item:hover{border-color:var(--accent)}
+.hf-item:focus-visible,.hf-open:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.hf-id{font-weight:700;font-variant-numeric:tabular-nums;flex:none;font-size:13px}
+.hf-item-text{flex:1;min-width:0;overflow-wrap:anywhere;line-height:1.4}
+.hf-item-state{font-size:12px;white-space:nowrap;flex:none;color:#64748b}
+.hf-item-state.done{color:#176b51}.hf-item-state.review{color:#96670b}
+[data-theme=dark] .hf-item-state{color:#aab8c9}
+[data-theme=dark] .hf-item-state.done{color:#8addc4}
+[data-theme=dark] .hf-item-state.review{color:#f2c675}
+.hf-mode-bar{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:9px;margin:0 0 14px;padding:11px 14px;border:1px solid var(--accent);border-radius:12px;background:rgba(23,107,101,.07)}
+.hf-mode-bar #hfModeTitle{display:block;font-weight:700;font-size:15px}
+.hf-mode-bar #hfModeProgress{display:block;margin-top:3px;font-size:13px}
+#hfModeBar[hidden],#qnav[hidden],#progress[hidden]{display:none!important}
+.hf-empty{grid-column:1/-1;border:1px dashed var(--border);border-radius:10px;padding:24px;text-align:center;line-height:1.6}
+@media(max-width:700px){#hfDialog{width:calc(100vw - 16px);max-height:94vh}.hf-dialog{padding:12px;gap:11px}.hf-dialog-head h2{font-size:18px}.hf-toolbar{grid-template-columns:1fr 1fr}.hf-field:first-child{grid-column:1/-1}.hf-check{white-space:normal}.hf-list{grid-template-columns:1fr}.hf-item{font-size:13px;gap:6px}.hf-mode-bar .row{width:100%}.hf-mode-bar .row button{flex:1}}
